@@ -31,10 +31,14 @@ Exposure is a Flikr clone with an e-commerce element that allows users to post i
 
 ## Bonus Features
 
-### 6. Following A User
-Logged in users can follow another user and be notified if they upload new images.
-Logged in users can unfollow another user to no longer be notified if they upload new images.
+### 6. Comments
+* Logged in users can comment on another user's image.
+* Logged in users can delete their comment on another user's image.
 
-### 7. Categories
-Logged in users will be able to view images within predetermined categories.
-Logged in users will be able to tag their images with predetermined categories. 
+### 7. Following A User
+* Logged in users can follow another user and be notified if they upload new images.
+* Logged in users can unfollow another user to no longer be notified if they upload new images.
+
+### 8. Categories
+* Logged in users will be able to view images within predetermined categories.
+* Logged in users will be able to tag their images with predetermined categories. 
