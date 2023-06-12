@@ -4,7 +4,7 @@ Exposure is a Flikr clone with an e-commerce element that allows users to post i
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use view any images without logging in.
-* Logged in users are directed to their home page where links to other artist page's are available.
+* Logged in users are directed to their home page where links to other users' pages are available.
 * Logged out users are directed to the landing page.
 
 ### 2. Images
