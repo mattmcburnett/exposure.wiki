@@ -18,12 +18,9 @@ Exposure is a Flikr clone with an e-commerce element that allows users to post i
 * Logged in users can cancel a royalty image license.
 
 ## Future Features
-
-### 4. Messages
-* Logged in users can message another user.
-* Logged in users can view their messages with another user.
-* Logged in users can update a message they have sent.
-* Logged in users can delete a message they have sent.
+### 4. Comments
+* Logged in users can comment on another user's image.
+* Logged in users can delete their comment on another user's image.
 
 ### 5. Likes
 * Logged in users can like and unlike an image.
@@ -31,9 +28,11 @@ Exposure is a Flikr clone with an e-commerce element that allows users to post i
 
 ## Bonus Features
 
-### 6. Comments
-* Logged in users can comment on another user's image.
-* Logged in users can delete their comment on another user's image.
+### 6. Messages
+* Logged in users can message another user.
+* Logged in users can view their messages with another user.
+* Logged in users can update a message they have sent.
+* Logged in users can delete a message they have sent.
 
 ### 7. Following A User
 * Logged in users can follow another user and be notified if they upload new images.
