@@ -1,1 +1,1 @@
-![Untitled (2)](https://github.com/mattmcburnett/exposure/assets/110564751/2ce521ff-9ad5-472c-ad8c-03fffdd274f4)
+![Untitled (3)](https://github.com/mattmcburnett/exposure/assets/110564751/9f08e4d7-7044-407b-91ba-f90d63627ee0)
